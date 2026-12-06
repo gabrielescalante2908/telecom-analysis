@@ -82,10 +82,15 @@ El proyecto utiliza tres conjuntos de datos:
 
 ## ▶️ Cómo ejecutar el proyecto
 
-1. Descarga o clona este repositorio.
-2. Abre el archivo `S7 Version-Estudiante-Project-ConnectaTel.ipynb` en Google Colab o Jupyter Notebook.
-3. Descarga los datasets utilizados y colócalos en la ruta correspondiente.
-4. Ejecuta las celdas del notebook en orden para reproducir el análisis.
+## ▶️ Cómo ejecutar el proyecto
+
+1. Clona o descarga este repositorio.
+2. Abre el notebook `S7 Version-Estudiante-Project-ConnectaTel.ipynb` en Google Colab o Jupyter Notebook.
+3. Descarga los datasets originales desde la plataforma de TripleTen.
+4. Carga los archivos `plans.csv`, `users_latam.csv` y `usage.csv` en el entorno de ejecución.
+5. Ejecuta las celdas del notebook en orden para reproducir el análisis.
+
+**Nota:** Los datasets no están incluidos en este repositorio. Deben obtenerse desde la fuente original del proyecto.
 
 ## 📁 Estructura del repositorio
 
@@ -93,11 +98,7 @@ El proyecto utiliza tres conjuntos de datos:
 telecom-analysis/
 │
 ├── S7 Version-Estudiante-Project-ConnectaTel.ipynb
-├── README.md
-└── datasets/
-    ├── plans.csv
-    ├── users_latam.csv
-    └── usage.csv
+└── README.md
 ```
 
 *Nota: La carpeta `datasets/` representa la organización recomendada para los archivos de datos.*
